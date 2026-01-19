@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": ["Hello! How can I help you?", "Hi! Ask me anything about college."]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["When are exams?", "exam schedule", "exam dates"],
+      "responses": ["Exams will start from March 10."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["placement details", "companies visiting", "placement info"],
+      "responses": ["Infosys, TCS, and Wipro are visiting this year."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Bye! Have a great day 😊"]
+    }
+  ]
+}
